@@ -1,0 +1,13 @@
+venv/
+env/
+.ipynb_checkpoints/
+
+# Other common ignores
+*.log
+*.DS_Store  # macOS
+*.idea/     # PyCharm
+*.egg-info/
+dist/
+build/
+*.csv       # If you have large datasets
+*.json      # Adjust based on your data files
